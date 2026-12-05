@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/front-end-lab-7-goods-gallery/static/css/main.097d1860.css",
+    "main.js": "/front-end-lab-7-goods-gallery/static/js/main.7e3611c9.js",
+    "static/js/453.a5823f05.chunk.js": "/front-end-lab-7-goods-gallery/static/js/453.a5823f05.chunk.js",
+    "index.html": "/front-end-lab-7-goods-gallery/index.html",
+    "main.097d1860.css.map": "/front-end-lab-7-goods-gallery/static/css/main.097d1860.css.map",
+    "main.7e3611c9.js.map": "/front-end-lab-7-goods-gallery/static/js/main.7e3611c9.js.map",
+    "453.a5823f05.chunk.js.map": "/front-end-lab-7-goods-gallery/static/js/453.a5823f05.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.097d1860.css",
+    "static/js/main.7e3611c9.js"
+  ]
+}
